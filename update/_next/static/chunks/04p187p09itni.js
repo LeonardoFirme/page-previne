@@ -1,0 +1,31 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,3374,e=>{"use strict";var t=e.i(43476),r=e.i(71645),a=e.i(46932),i=e.i(88653),n=e.i(11152);function s(){let[e,i]=(0,r.useState)(!0);return(0,r.useEffect)(()=>{i(document.documentElement.classList.contains("dark"))},[]),(0,t.jsxs)("button",{onClick:()=>{e?(document.documentElement.classList.remove("dark"),localStorage.setItem("theme","light"),i(!1)):(document.documentElement.classList.add("dark"),localStorage.setItem("theme","dark"),i(!0))},"aria-label":"Alternar tema",className:"relative w-18 h-9 bg-zinc-100 dark:bg-zinc-900 rounded-full flex items-center transition-colors border border-zinc-200 dark:border-zinc-800 cursor-pointer overflow-hidden",children:[(0,t.jsxs)("div",{className:"absolute inset-0 flex justify-between items-center px-2 pointer-events-none",children:[(0,t.jsx)(n.FaSun,{className:`w-4 h-4 transition-opacity duration-300 ${e?"opacity-20":"opacity-100 text-amber-500"}`}),(0,t.jsx)(n.FaMoon,{className:`w-4 h-4 transition-opacity duration-300 ${e?"opacity-100 text-amber-400":"opacity-20"}`})]}),(0,t.jsx)(a.motion.div,{initial:!1,animate:{x:e?36:4},transition:{type:"spring",stiffness:500,damping:30},className:"relative z-10 w-7 h-7 bg-amber-400 dark:bg-amber-500 rounded-full shadow-md flex items-center justify-center",children:(0,t.jsx)("div",{className:"w-1 h-3 bg-zinc-950/10 rounded-full"})})]})}e.s(["default",0,function(){let[e,n]=(0,r.useState)(!1),[c,o]=(0,r.useState)(!1),[l,d]=(0,r.useState)("");(0,r.useEffect)(()=>{let e=()=>n(window.scrollY>20);return window.addEventListener("scroll",e),d(new Date().getTime().toString()),()=>window.removeEventListener("scroll",e)},[]);let m=[{name:"Início",href:"/"},{name:"Sobre",href:"/#sobre"},{name:"Serviços",href:"/#servicos"},{name:"Portfólio",href:"/#portfolio"},{name:"FAQ",href:"/#faq"}];return(0,t.jsxs)(t.Fragment,{children:[(0,t.jsx)(a.motion.header,{initial:{y:-100,opacity:0},animate:{y:0,opacity:1},className:`fixed top-0 left-0 w-full z-50 transition-all duration-500 ${e?"py-4 bg-white/80 dark:bg-zinc-950/80 backdrop-blur-xl border-b border-zinc-200 dark:border-zinc-800 shadow-lg":"py-8 bg-transparent"}`,children:(0,t.jsxs)("div",{className:"container mx-auto px-6 flex items-center justify-between",children:[(0,t.jsxs)("div",{className:"flex items-center gap-4 group cursor-pointer",onClick:()=>window.scrollTo({top:0,behavior:"smooth"}),children:[(0,t.jsxs)("div",{className:"relative w-32 h-10 md:w-40 md:h-12 flex items-center",children:[(0,t.jsx)("img",{src:`/logos/previne_light.png?v=${l||"static"}`,alt:"Previne Studio",className:"w-full h-full object-contain dark:hidden",loading:"eager"}),(0,t.jsx)("img",{src:`/logos/previne_dark.png?v=${l||"static"}`,alt:"Previne Studio",className:"w-full h-full object-contain hidden dark:block",loading:"eager"})]}),(0,t.jsxs)("div",{className:"hidden lg:flex flex-col border-l border-zinc-200 dark:border-zinc-800 pl-4",children:[(0,t.jsx)("span",{className:"text-[10px] font-black uppercase tracking-[0.4em] text-amber-400",children:"Porto Alegre"}),(0,t.jsx)("span",{className:"text-[8px] font-bold uppercase tracking-[0.2em] text-zinc-500 mt-0.5",children:"Performance Detailing"})]})]}),(0,t.jsx)("nav",{className:"hidden md:flex items-center bg-zinc-100 dark:bg-zinc-900 px-2 py-1.5 rounded-full border border-zinc-200 dark:border-zinc-800",children:m.map(e=>(0,t.jsx)("a",{href:e.href,className:"px-5 py-2 text-[11px] font-black uppercase tracking-widest text-zinc-600 dark:text-zinc-400 hover:text-amber-400 dark:hover:text-amber-400 transition-all relative",children:e.name},e.name))}),(0,t.jsxs)("div",{className:"flex items-center gap-4 md:gap-8",children:[(0,t.jsx)(s,{}),(0,t.jsxs)("button",{"aria-label":"Menu",onClick:()=>o(!c),className:"md:hidden flex flex-col gap-1.5 p-2 group",children:[(0,t.jsx)("div",{className:`h-0.5 bg-zinc-900 dark:bg-zinc-100 transition-all ${c?"w-8 rotate-45 translate-y-2":"w-8"}`}),(0,t.jsx)("div",{className:`h-0.5 bg-amber-400 transition-all ${c?"opacity-0":"w-6 ml-2"}`}),(0,t.jsx)("div",{className:`h-0.5 bg-zinc-900 dark:bg-zinc-100 transition-all ${c?"w-8 -rotate-45 -translate-y-1":"w-4 ml-4"}`})]})]})]})}),(0,t.jsx)(i.AnimatePresence,{children:c&&(0,t.jsxs)(a.motion.div,{initial:{x:"100%"},animate:{x:0},exit:{x:"100%"},transition:{type:"spring",damping:25,stiffness:200},className:"fixed inset-0 z-60 bg-white dark:bg-zinc-950 flex flex-col items-center justify-center p-6",children:[(0,t.jsx)("button",{onClick:()=>o(!1),className:"absolute top-8 right-8 text-amber-400 font-black uppercase text-xs tracking-widest",children:"Fechar [x]"}),(0,t.jsxs)("div",{className:"flex flex-col gap-8 items-center",children:[m.map(e=>(0,t.jsx)("a",{href:e.href,onClick:()=>o(!1),className:"text-4xl font-black tracking-tighter text-zinc-900 dark:text-zinc-100 hover:text-amber-400 transition-colors",children:e.name},e.name)),(0,t.jsx)("div",{className:"mt-8 pt-8 border-t border-zinc-200 dark:border-zinc-800 w-full flex justify-center",children:(0,t.jsx)(s,{})})]})]})})]})}],3374)},56810,e=>{"use strict";var t=e.i(43476);e.s(["default",0,function(){let e=`
+    (function() {
+      try {
+        const theme = localStorage.getItem('theme');
+        const supportDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        if (theme === 'dark' || (!theme && supportDark)) {
+          document.documentElement.classList.add('dark');
+        } else {
+          document.documentElement.classList.remove('dark');
+        }
+
+        if ('serviceWorker' in navigator) {
+          navigator.serviceWorker.getRegistrations().then(function(registrations) {
+            for(let registration of registrations) {
+              registration.unregister();
+            }
+          });
+        }
+
+        if ('caches' in window) {
+          caches.keys().then(function(names) {
+            for (let name of names) {
+              caches.delete(name);
+            }
+          });
+        }
+      } catch (e) {
+        console.error('ThemeScript Error:', e);
+      }
+    })();
+  `;return(0,t.jsx)("script",{dangerouslySetInnerHTML:{__html:e}})}])}]);
